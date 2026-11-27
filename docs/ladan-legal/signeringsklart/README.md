@@ -6,6 +6,8 @@ Personnummer skrivs med **årtion** (tio siffror): `YYYYMMDD-NNNN`.
 
 **Firmateckning:** Johan Rabén och Max Brar, **var för sig**.
 
+Digitala signaturer (höjd 80 px): Johan (`johan-raben-sign.png`) och Max (`max-brar-sign.png`).
+
 ## Omgång 1 — bilda stiftelsen (Johan + Max)
 
 | # | Handling | Skriver under | Ex |
@@ -14,8 +16,11 @@ Personnummer skrivs med **årtion** (tio siffror): `YYYYMMDD-NNNN`.
 | [02](02-stadgar.md) | Stadgar | — (bilaga) | 1 |
 | [03](03-protokoll-konstituerande.md) | Konstituerande protokoll | Johan + Max | 2 |
 | [04](04-forvaltningsatagande.md) | Förvaltningsåtagande | Johan + Max | 2 |
+| [11](11-revisorsatagande.md) | Lekmannarevisor åtagande | Peter | 1 |
 
-Därefter skanning till Länsstyrelsen.
+Därefter skanning till Länsstyrelsen. Ifyllning: [`10-registrering-lansstyrelsen.md`](10-registrering-lansstyrelsen.md).
+
+**Inskickat 2026-11-25 18:17.** Ankomstnummer `1795624418062` (Länsstyrelsen Örebro).
 
 ## Omgång 2 — när org.nr finns
 

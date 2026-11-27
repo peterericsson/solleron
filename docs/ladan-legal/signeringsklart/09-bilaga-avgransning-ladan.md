@@ -67,3 +67,5 @@ Arrendet omfattar **byggnadens fotavtryck** plus **mark på framsidan mot vägen
 ## Övernattning
 
 Övernattning ska **inte** kunna ske i ladan.
+
+**Ort och datum:** Sollerön, 2026-10-15

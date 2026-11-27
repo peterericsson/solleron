@@ -69,17 +69,19 @@ Parterna ska **medverka** till **inskrivning** av arrendet i fastighetsregistret
 
 Arrendatorn har **rätt till nödvändig åtkomst** över arrendgivarnas mark (väg, uppfart) för att nå ladbyggnaden, i den omfattning som följer av servitut, praxis eller särskild överenskommelse.
 
+<br><br><br>
+
 ## 10. Tvist
 
 Svensk lag. Tvist löses i första hand genom **förhandling**; i andra hand **Mora tingsrätt**.
 
-**Ort och datum:** _______________
+**Ort och datum:** Sollerön, 2026-10-15
 
 | | Personnummer | Underskrift |
 |--|--------------|-------------|
 | Julia Shantz, arrendgivare | 19990715-6120 | _________________________ |
 | Lycke Rabén, arrendgivare | 20070207-5367 | _________________________ |
-| Stiftelsen Omskapa Världen, Johan Rabén | 19690310-0292 | _________________________ |
-| Stiftelsen Omskapa Världen, Max Brar | 19700907-2419 | _________________________ |
+| Stiftelsen Omskapa Världen, Johan Rabén | 19690310-0292 | <img src="../../../assets/signatures/johan-raben-sign.png" alt="Underskrift Johan Rabén" height="80"> |
+| Stiftelsen Omskapa Världen, Max Brar | 19700907-2419 | <img src="../../../assets/signatures/max-brar-sign.png" alt="Underskrift Max Brar" height="80"> |
 
 **Bilaga:** Avgränsning Sollerö Ladan

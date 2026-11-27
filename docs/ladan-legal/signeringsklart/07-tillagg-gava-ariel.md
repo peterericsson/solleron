@@ -32,7 +32,7 @@ De vuxna syskonen **samtycker** till att Ariels andel (1/3) ska övergå enligt 
 - **inte försälja, inteckna eller på annat sätt förfoga** över fastigheten på sätt som **försvårar** Ariels framtida andel, utan Ariels **förmyndares** medverkan (tills Ariel fyller 18) och utan skriftligt samtycke från givaren så länge givaren lever;
 - **medverka** till lagfart när Ariel Lindell fyller 18, så att **tre lika andelar** (1/3 var) uppnås;
 - informera Ariel (via förmyndare) om detta tillägg när Ariel är **15 år**, om inte givaren redan gjort det.
-
+<br><br>
 ## 4. Förvaltning tills Ariel fyller 18
 
 Ariels framtida andel **ägs inte** av honom före 18-årsdagen. Till dess:
@@ -49,11 +49,11 @@ Givarens **förpliktelse** enligt §2 ska **fullgöras av dödsboet** i den mån
 
 Ariels **förmyndare** Johan Rabén, 19690310-0292, och Maria Troive Lindell, 19731030-8528, undertecknar detta tillägg **för Ariels räkning** som bekräftelse på att gåvan vid 18 är **till Ariels fördel**.
 
-**Ort och datum:** _______________
+**Ort och datum:** Sollerön, 2026-10-15
 
 | | Personnummer | Underskrift |
 |--|--------------|-------------|
-| Givare, Johan Rabén | 19690310-0292 | _________________________ |
+| Givare, Johan Rabén | 19690310-0292 | <img src="../../../assets/signatures/johan-raben-sign.png" alt="Underskrift Johan Rabén" height="80"> |
 | Julia Shantz | 19990715-6120 | _________________________ |
 | Lycke Rabén | 20070207-5367 | _________________________ |
 | Förmyndare, Maria Troive Lindell | 19731030-8528 | _________________________ |

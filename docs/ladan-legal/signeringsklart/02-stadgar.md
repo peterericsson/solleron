@@ -58,3 +58,5 @@ Upplösning endast om ändamålet blir omöjligt. Kvarvarande tillgångar tillfa
 ## § 9 Tillämplig lag
 
 Svensk lag, särskilt stiftelselagen.
+
+**Ort och datum:** Sollerön, 2026-10-15

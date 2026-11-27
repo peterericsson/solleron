@@ -59,11 +59,11 @@ Mottagarna **samtycker** till arrendet och till att stiftelsen nyttjar ladan fö
 
 Gåvan övergår till mottagarna den dag detta gåvobrev undertecknas.
 
-**Ort och datum:** _______________
+**Ort och datum:** Sollerön, 2026-10-15
 
 | | Personnummer | Underskrift |
 |--|--------------|-------------|
-| Givare, Johan Rabén | 19690310-0292 | _________________________ |
+| Givare, Johan Rabén | 19690310-0292 | <img src="../../../assets/signatures/johan-raben-sign.png" alt="Underskrift Johan Rabén" height="80"> |
 | Mottagare, Julia Shantz | 19990715-6120 | _________________________ |
 | Mottagare, Lycke Rabén | 20070207-5367 | _________________________ |
 

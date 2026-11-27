@@ -31,6 +31,7 @@ Avtalet gäller **hela fastigheten Mora Bodarna 108:6** med följande byggnader:
 
 Johan ska **inte** råda över ladbyggnaden eller stiftelsens verksamhet där.
 
+<br><br><br><br><br>
 ## 3. Johans rättigheter
 
 Under sin **livstid** har Johan rätt att:
@@ -67,7 +68,7 @@ Renoveringar **ovan normalt underhåll** kräver **skriftligt godkännande** av 
 ### Ladans underhåll
 
 Underhåll av **Sollerö Ladan** betalas av **stiftelsen** enligt arrendeavtal — **inte** av Johan enligt detta avtal.
-
+<br><br><br>
 ## 6. Ägarnas rättigheter
 
 Ägarna är **lagfarna ägare** och kan:
@@ -92,12 +93,12 @@ Arrendet till stiftelsen **följer fastigheten** och ska inte påverkas av förs
 
 Avtalet gäller från den dag det undertecknas tills Johan avlider eller avtalet upphör enligt §7.
 
-**Ort och datum:** _______________
+**Ort och datum:** Sollerön, 2026-10-15
 
 | | Personnummer | Underskrift |
 |--|--------------|-------------|
 | Julia Shantz, ägare | 19990715-6120 | _________________________ |
 | Lycke Rabén, ägare | 20070207-5367 | _________________________ |
-| Johan Rabén, förvaltare/nyttjare | 19690310-0292 | _________________________ |
+| Johan Rabén, förvaltare/nyttjare | 19690310-0292 | <img src="../../../assets/signatures/johan-raben-sign.png" alt="Underskrift Johan Rabén" height="80"> |
 
 **Bilaga:** Avgränsning Sollerö Ladan

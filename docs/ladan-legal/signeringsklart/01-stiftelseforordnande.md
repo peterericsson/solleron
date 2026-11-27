@@ -26,6 +26,7 @@ Eventuellt överskott ska återinvesteras i ändamålet. **Vinst i materialistis
 
 Stiftaren tillför vid bildandet byggnaden **Sollerö Ladan** på fastigheten Mora Bodarna 108:6, Mora kommun. Marken upplåts genom **100-års arrende** när stiftelsen är registrerad.
 
+<br><br><br><br><br><br>
 ## 5. Styrelse
 
 Stiftelsen ska ha en styrelse om **två (2)** ledamöter.
@@ -60,15 +61,16 @@ Ingen revisor utses vid bildandet. Styrelsen bedömer revisionsplikt enligt lag 
 ## 10. Förordnande om varaktighet
 
 Stiftelsen ska bestå **tills vidare**. Upplösning får endast ske om ändamålet blir **omöjligt** att fullgöra; vid upplösning tillfaller kvarvarande tillgångar **annan ideell verksamhet eller organisation med liknande syfte**.
-
+<br><br><br><br><br><br><br><br>
 ## 11. Övrigt
 
 Stiftelsen strävar efter **win-win-win**-samverkan enligt stadgarna (samarbeten, utbyten och handel där alla parter — inklusive planeten och miljön — i största mån har utbyte).
 
-**Ort och datum:** _______________
+**Ort och datum:** Sollerön, 2026-10-15
 
 **Stiftarens underskrift:**
 
-_________________________  
+<img src="../../../assets/signatures/johan-raben-sign.png" alt="Underskrift Johan Rabén" height="80">
+
 Johan Rabén  
 19690310-0292

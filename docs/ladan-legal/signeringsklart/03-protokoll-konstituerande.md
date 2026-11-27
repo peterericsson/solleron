@@ -1,7 +1,8 @@
 # Protokoll — konstituerande styrelsemöte
 
 **Stiftelse:** Stiftelsen Omskapa Världen  
-**Datum:** _______________  
+**Ort:** Sollerön  
+**Datum:** 2026-10-15  
 **Plats:** Budgatu 100, 790 92 Sollerön
 
 ## Närvarande
@@ -42,9 +43,9 @@ Styrelsen bedömer att revisor **inte** utses vid bildandet. Revisionsplikt enli
 
 Styrelsen undertecknar särskilt **förvaltningsåtagande** av dagens datum.
 
-**Justeras:** _______________
+**Justeras:** Sollerön, 2026-10-15
 
 | | Personnummer | Underskrift |
 |--|--------------|-------------|
-| Johan Rabén, ordförande | 19690310-0292 | _________________________ |
-| Max Brar, ledamot | 19700907-2419 | _________________________ |
+| Johan Rabén, ordförande | 19690310-0292 | <img src="../../../assets/signatures/johan-raben-sign.png" alt="Underskrift Johan Rabén" height="80"> |
+| Max Brar, ledamot | 19700907-2419 | <img src="../../../assets/signatures/max-brar-sign.png" alt="Underskrift Max Brar" height="80"> |
